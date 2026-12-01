@@ -2,6 +2,11 @@
   "retentionDays": 90,
   "dates": [
     {
+      "date": "2026-12-01",
+      "json": "bot-xrt-2026-12-01.json",
+      "csv": "bot-xrt-2026-12-01.csv"
+    },
+    {
       "date": "2026-11-30",
       "json": "bot-xrt-2026-11-30.json",
       "csv": "bot-xrt-2026-11-30.csv"
@@ -320,11 +325,6 @@
       "date": "2026-09-02",
       "json": "bot-xrt-2026-09-02.json",
       "csv": "bot-xrt-2026-09-02.csv"
-    },
-    {
-      "date": "2026-09-01",
-      "json": "bot-xrt-2026-09-01.json",
-      "csv": "bot-xrt-2026-09-01.csv"
     }
   ]
 }
