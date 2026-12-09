@@ -2,7 +2,7 @@
   "source": "Bank of Taiwan",
   "sourceUrl": "https://rate.bot.com.tw/xrt/flcsv/0/day",
   "base": "TWD",
-  "fetchedAtUtc": "2026-12-09T10:41:08.315565+00:00",
+  "fetchedAtUtc": "2026-12-09T15:16:03.580894+00:00",
   "rateCount": 19,
   "rates": [
     {
@@ -70,12 +70,12 @@
     {
       "currency": "GBP",
       "cash": {
-        "buy": 41.81,
-        "sell": 43.93
+        "buy": 41.9,
+        "sell": 44.02
       },
       "spot": {
-        "buy": 42.705,
-        "sell": 43.335
+        "buy": 42.795,
+        "sell": 43.425
       },
       "forward": {
         "buy": {
@@ -101,12 +101,12 @@
     {
       "currency": "AUD",
       "cash": {
-        "buy": 21.36,
-        "sell": 22.14
+        "buy": 21.41,
+        "sell": 22.19
       },
       "spot": {
-        "buy": 21.575,
-        "sell": 21.92
+        "buy": 21.625,
+        "sell": 21.97
       },
       "forward": {
         "buy": {
@@ -132,12 +132,12 @@
     {
       "currency": "CAD",
       "cash": {
-        "buy": 22.68,
-        "sell": 23.59
+        "buy": 22.64,
+        "sell": 23.55
       },
       "spot": {
-        "buy": 23.01,
-        "sell": 23.34
+        "buy": 22.97,
+        "sell": 23.3
       },
       "forward": {
         "buy": {
@@ -163,12 +163,12 @@
     {
       "currency": "SGD",
       "cash": {
-        "buy": 24.94,
-        "sell": 25.85
+        "buy": 24.97,
+        "sell": 25.88
       },
       "spot": {
-        "buy": 25.41,
-        "sell": 25.63
+        "buy": 25.44,
+        "sell": 25.66
       },
       "forward": {
         "buy": {
@@ -194,12 +194,12 @@
     {
       "currency": "CHF",
       "cash": {
-        "buy": 37.8,
-        "sell": 39.0
+        "buy": 37.82,
+        "sell": 39.02
       },
       "spot": {
-        "buy": 38.41,
-        "sell": 38.8
+        "buy": 38.43,
+        "sell": 38.82
       },
       "forward": {
         "buy": {
@@ -260,8 +260,8 @@
         "sell": null
       },
       "spot": {
-        "buy": 1.848,
-        "sell": 1.938
+        "buy": 1.855,
+        "sell": 1.945
       },
       "forward": {
         "buy": {
@@ -318,12 +318,12 @@
     {
       "currency": "NZD",
       "cash": {
-        "buy": 17.41,
-        "sell": 18.26
+        "buy": 17.47,
+        "sell": 18.32
       },
       "spot": {
-        "buy": 17.74,
-        "sell": 18.04
+        "buy": 17.8,
+        "sell": 18.1
       },
       "forward": {
         "buy": {
@@ -349,12 +349,12 @@
     {
       "currency": "THB",
       "cash": {
-        "buy": 0.844,
-        "sell": 1.034
+        "buy": 0.846,
+        "sell": 1.036
       },
       "spot": {
-        "buy": 0.9544,
-        "sell": 1.0004
+        "buy": 0.9564,
+        "sell": 1.0024
       },
       "forward": {
         "buy": {
@@ -380,8 +380,8 @@
     {
       "currency": "PHP",
       "cash": {
-        "buy": 0.4484,
-        "sell": 0.5804
+        "buy": 0.4488,
+        "sell": 0.5808
       },
       "spot": {
         "buy": null,
@@ -442,12 +442,12 @@
     {
       "currency": "EUR",
       "cash": {
-        "buy": 35.08,
-        "sell": 36.42
+        "buy": 35.12,
+        "sell": 36.46
       },
       "spot": {
-        "buy": 35.595,
-        "sell": 36.195
+        "buy": 35.635,
+        "sell": 36.235
       },
       "forward": {
         "buy": {
@@ -473,8 +473,8 @@
     {
       "currency": "KRW",
       "cash": {
-        "buy": 0.02327,
-        "sell": 0.02717
+        "buy": 0.02328,
+        "sell": 0.02718
       },
       "spot": {
         "buy": null,
@@ -661,12 +661,12 @@
     "GBP": {
       "currency": "GBP",
       "cash": {
-        "buy": 41.81,
-        "sell": 43.93
+        "buy": 41.9,
+        "sell": 44.02
       },
       "spot": {
-        "buy": 42.705,
-        "sell": 43.335
+        "buy": 42.795,
+        "sell": 43.425
       },
       "forward": {
         "buy": {
@@ -692,12 +692,12 @@
     "AUD": {
       "currency": "AUD",
       "cash": {
-        "buy": 21.36,
-        "sell": 22.14
+        "buy": 21.41,
+        "sell": 22.19
       },
       "spot": {
-        "buy": 21.575,
-        "sell": 21.92
+        "buy": 21.625,
+        "sell": 21.97
       },
       "forward": {
         "buy": {
@@ -723,12 +723,12 @@
     "CAD": {
       "currency": "CAD",
       "cash": {
-        "buy": 22.68,
-        "sell": 23.59
+        "buy": 22.64,
+        "sell": 23.55
       },
       "spot": {
-        "buy": 23.01,
-        "sell": 23.34
+        "buy": 22.97,
+        "sell": 23.3
       },
       "forward": {
         "buy": {
@@ -754,12 +754,12 @@
     "SGD": {
       "currency": "SGD",
       "cash": {
-        "buy": 24.94,
-        "sell": 25.85
+        "buy": 24.97,
+        "sell": 25.88
       },
       "spot": {
-        "buy": 25.41,
-        "sell": 25.63
+        "buy": 25.44,
+        "sell": 25.66
       },
       "forward": {
         "buy": {
@@ -785,12 +785,12 @@
     "CHF": {
       "currency": "CHF",
       "cash": {
-        "buy": 37.8,
-        "sell": 39.0
+        "buy": 37.82,
+        "sell": 39.02
       },
       "spot": {
-        "buy": 38.41,
-        "sell": 38.8
+        "buy": 38.43,
+        "sell": 38.82
       },
       "forward": {
         "buy": {
@@ -851,8 +851,8 @@
         "sell": null
       },
       "spot": {
-        "buy": 1.848,
-        "sell": 1.938
+        "buy": 1.855,
+        "sell": 1.945
       },
       "forward": {
         "buy": {
@@ -909,12 +909,12 @@
     "NZD": {
       "currency": "NZD",
       "cash": {
-        "buy": 17.41,
-        "sell": 18.26
+        "buy": 17.47,
+        "sell": 18.32
       },
       "spot": {
-        "buy": 17.74,
-        "sell": 18.04
+        "buy": 17.8,
+        "sell": 18.1
       },
       "forward": {
         "buy": {
@@ -940,12 +940,12 @@
     "THB": {
       "currency": "THB",
       "cash": {
-        "buy": 0.844,
-        "sell": 1.034
+        "buy": 0.846,
+        "sell": 1.036
       },
       "spot": {
-        "buy": 0.9544,
-        "sell": 1.0004
+        "buy": 0.9564,
+        "sell": 1.0024
       },
       "forward": {
         "buy": {
@@ -971,8 +971,8 @@
     "PHP": {
       "currency": "PHP",
       "cash": {
-        "buy": 0.4484,
-        "sell": 0.5804
+        "buy": 0.4488,
+        "sell": 0.5808
       },
       "spot": {
         "buy": null,
@@ -1033,12 +1033,12 @@
     "EUR": {
       "currency": "EUR",
       "cash": {
-        "buy": 35.08,
-        "sell": 36.42
+        "buy": 35.12,
+        "sell": 36.46
       },
       "spot": {
-        "buy": 35.595,
-        "sell": 36.195
+        "buy": 35.635,
+        "sell": 36.235
       },
       "forward": {
         "buy": {
@@ -1064,8 +1064,8 @@
     "KRW": {
       "currency": "KRW",
       "cash": {
-        "buy": 0.02327,
-        "sell": 0.02717
+        "buy": 0.02328,
+        "sell": 0.02718
       },
       "spot": {
         "buy": null,
