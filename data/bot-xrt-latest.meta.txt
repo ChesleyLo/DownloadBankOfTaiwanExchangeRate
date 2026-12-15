@@ -1,9 +1,9 @@
 source=https://rate.bot.com.tw/xrt/flcsv/0/day
-fetched_at_utc=2026-12-15T05:10:39.700021+00:00
-csv_sha256=350372c149398c00573ea89e178640fac5325fe0e56184feb80dfba8205a2190
-json_sha256=59bb0978cf3559efca12cad1abdacfa4aa4ce733b478cb7657718a6d511e6767
+fetched_at_utc=2026-12-15T06:10:30.009543+00:00
+csv_sha256=db9ea35c79e53a5b3e1f63f5587f87aa5244adf143c9ae567857fabdb2e1003c
+json_sha256=df57fee981bb22c72ff82e33817eec12f6d22933bcb0da2c4ebab81a8a105c0c
 csv_bytes=3715
-json_bytes=22655
+json_bytes=22659
 rate_count=19
 history_dir=/home/runner/work/DownloadBankOfTaiwanExchangeRate/DownloadBankOfTaiwanExchangeRate/data/history
 retention_days=90
