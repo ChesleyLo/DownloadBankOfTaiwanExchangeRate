@@ -1,7 +1,7 @@
 source=https://rate.bot.com.tw/xrt/flcsv/0/day
-fetched_at_utc=2026-12-16T10:30:22.304063+00:00
+fetched_at_utc=2026-12-16T10:30:52.952131+00:00
 csv_sha256=cea2a49e85bd1c576abcd7dbb5d6540a2a8d46a0108532e68d31add1e5cb98c4
-json_sha256=a8e99db3967249a52dcb34e895bac68d533bafad69d673f263365f0237bc6bb7
+json_sha256=b56f6d630a2c67dcf391a5606aa1e74a5110583cc9723e21242d65aa03da0eb9
 csv_bytes=3715
 json_bytes=22671
 rate_count=19
