@@ -2,7 +2,7 @@
   "source": "Bank of Taiwan",
   "sourceUrl": "https://rate.bot.com.tw/xrt/flcsv/0/day",
   "base": "TWD",
-  "fetchedAtUtc": "2026-12-18T10:30:45.408186+00:00",
+  "fetchedAtUtc": "2026-12-18T10:46:00.012604+00:00",
   "rateCount": 19,
   "rates": [
     {
@@ -70,12 +70,12 @@
     {
       "currency": "GBP",
       "cash": {
-        "buy": 41.11,
-        "sell": 43.23
+        "buy": 41.14,
+        "sell": 43.26
       },
       "spot": {
-        "buy": 42.005,
-        "sell": 42.635
+        "buy": 42.035,
+        "sell": 42.665
       },
       "forward": {
         "buy": {
@@ -473,8 +473,8 @@
     {
       "currency": "KRW",
       "cash": {
-        "buy": 0.02283,
-        "sell": 0.02673
+        "buy": 0.0228,
+        "sell": 0.0267
       },
       "spot": {
         "buy": null,
@@ -661,12 +661,12 @@
     "GBP": {
       "currency": "GBP",
       "cash": {
-        "buy": 41.11,
-        "sell": 43.23
+        "buy": 41.14,
+        "sell": 43.26
       },
       "spot": {
-        "buy": 42.005,
-        "sell": 42.635
+        "buy": 42.035,
+        "sell": 42.665
       },
       "forward": {
         "buy": {
@@ -1064,8 +1064,8 @@
     "KRW": {
       "currency": "KRW",
       "cash": {
-        "buy": 0.02283,
-        "sell": 0.02673
+        "buy": 0.0228,
+        "sell": 0.0267
       },
       "spot": {
         "buy": null,
