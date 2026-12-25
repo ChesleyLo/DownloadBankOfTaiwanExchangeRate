@@ -2,7 +2,7 @@
   "source": "Bank of Taiwan",
   "sourceUrl": "https://rate.bot.com.tw/xrt/flcsv/0/day",
   "base": "TWD",
-  "fetchedAtUtc": "2026-12-25T05:14:47.631796+00:00",
+  "fetchedAtUtc": "2026-12-25T06:10:19.871660+00:00",
   "rateCount": 19,
   "rates": [
     {
@@ -225,12 +225,12 @@
     {
       "currency": "JPY",
       "cash": {
-        "buy": 0.1949,
-        "sell": 0.2077
+        "buy": 0.1948,
+        "sell": 0.2076
       },
       "spot": {
-        "buy": 0.2017,
-        "sell": 0.2067
+        "buy": 0.2016,
+        "sell": 0.2066
       },
       "forward": {
         "buy": {
@@ -816,12 +816,12 @@
     "JPY": {
       "currency": "JPY",
       "cash": {
-        "buy": 0.1949,
-        "sell": 0.2077
+        "buy": 0.1948,
+        "sell": 0.2076
       },
       "spot": {
-        "buy": 0.2017,
-        "sell": 0.2067
+        "buy": 0.2016,
+        "sell": 0.2066
       },
       "forward": {
         "buy": {
