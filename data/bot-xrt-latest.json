@@ -2,7 +2,7 @@
   "source": "Bank of Taiwan",
   "sourceUrl": "https://rate.bot.com.tw/xrt/flcsv/0/day",
   "base": "TWD",
-  "fetchedAtUtc": "2026-12-25T02:17:36.024978+00:00",
+  "fetchedAtUtc": "2026-12-25T03:10:37.631273+00:00",
   "rateCount": 19,
   "rates": [
     {
@@ -132,12 +132,12 @@
     {
       "currency": "CAD",
       "cash": {
-        "buy": 22.56,
-        "sell": 23.47
+        "buy": 22.55,
+        "sell": 23.46
       },
       "spot": {
-        "buy": 22.89,
-        "sell": 23.22
+        "buy": 22.88,
+        "sell": 23.21
       },
       "forward": {
         "buy": {
@@ -291,8 +291,8 @@
         "sell": null
       },
       "spot": {
-        "buy": 3.1,
-        "sell": 3.22
+        "buy": 3.09,
+        "sell": 3.21
       },
       "forward": {
         "buy": {
@@ -349,12 +349,12 @@
     {
       "currency": "THB",
       "cash": {
-        "buy": 0.8462,
-        "sell": 1.0362
+        "buy": 0.8439,
+        "sell": 1.0339
       },
       "spot": {
-        "buy": 0.9566,
-        "sell": 1.0026
+        "buy": 0.9543,
+        "sell": 1.0003
       },
       "forward": {
         "buy": {
@@ -723,12 +723,12 @@
     "CAD": {
       "currency": "CAD",
       "cash": {
-        "buy": 22.56,
-        "sell": 23.47
+        "buy": 22.55,
+        "sell": 23.46
       },
       "spot": {
-        "buy": 22.89,
-        "sell": 23.22
+        "buy": 22.88,
+        "sell": 23.21
       },
       "forward": {
         "buy": {
@@ -882,8 +882,8 @@
         "sell": null
       },
       "spot": {
-        "buy": 3.1,
-        "sell": 3.22
+        "buy": 3.09,
+        "sell": 3.21
       },
       "forward": {
         "buy": {
@@ -940,12 +940,12 @@
     "THB": {
       "currency": "THB",
       "cash": {
-        "buy": 0.8462,
-        "sell": 1.0362
+        "buy": 0.8439,
+        "sell": 1.0339
       },
       "spot": {
-        "buy": 0.9566,
-        "sell": 1.0026
+        "buy": 0.9543,
+        "sell": 1.0003
       },
       "forward": {
         "buy": {
