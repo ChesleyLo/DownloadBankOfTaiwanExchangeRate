@@ -2,7 +2,7 @@
   "source": "Bank of Taiwan",
   "sourceUrl": "https://rate.bot.com.tw/xrt/flcsv/0/day",
   "base": "TWD",
-  "fetchedAtUtc": "2026-12-25T09:20:43.488285+00:00",
+  "fetchedAtUtc": "2026-12-25T10:30:47.193251+00:00",
   "rateCount": 19,
   "rates": [
     {
@@ -349,12 +349,12 @@
     {
       "currency": "THB",
       "cash": {
-        "buy": 0.8433,
-        "sell": 1.0333
+        "buy": 0.8412,
+        "sell": 1.0312
       },
       "spot": {
-        "buy": 0.9537,
-        "sell": 0.9997
+        "buy": 0.9516,
+        "sell": 0.9976
       },
       "forward": {
         "buy": {
@@ -380,8 +380,8 @@
     {
       "currency": "PHP",
       "cash": {
-        "buy": 0.4505,
-        "sell": 0.5825
+        "buy": 0.4496,
+        "sell": 0.5816
       },
       "spot": {
         "buy": null,
@@ -473,8 +473,8 @@
     {
       "currency": "KRW",
       "cash": {
-        "buy": 0.02303,
-        "sell": 0.02693
+        "buy": 0.02296,
+        "sell": 0.02686
       },
       "spot": {
         "buy": null,
@@ -940,12 +940,12 @@
     "THB": {
       "currency": "THB",
       "cash": {
-        "buy": 0.8433,
-        "sell": 1.0333
+        "buy": 0.8412,
+        "sell": 1.0312
       },
       "spot": {
-        "buy": 0.9537,
-        "sell": 0.9997
+        "buy": 0.9516,
+        "sell": 0.9976
       },
       "forward": {
         "buy": {
@@ -971,8 +971,8 @@
     "PHP": {
       "currency": "PHP",
       "cash": {
-        "buy": 0.4505,
-        "sell": 0.5825
+        "buy": 0.4496,
+        "sell": 0.5816
       },
       "spot": {
         "buy": null,
@@ -1064,8 +1064,8 @@
     "KRW": {
       "currency": "KRW",
       "cash": {
-        "buy": 0.02303,
-        "sell": 0.02693
+        "buy": 0.02296,
+        "sell": 0.02686
       },
       "spot": {
         "buy": null,
