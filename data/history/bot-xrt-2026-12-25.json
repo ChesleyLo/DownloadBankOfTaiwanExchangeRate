@@ -2,7 +2,7 @@
   "source": "Bank of Taiwan",
   "sourceUrl": "https://rate.bot.com.tw/xrt/flcsv/0/day",
   "base": "TWD",
-  "fetchedAtUtc": "2026-12-25T01:25:28.721302+00:00",
+  "fetchedAtUtc": "2026-12-25T02:10:39.657677+00:00",
   "rateCount": 19,
   "rates": [
     {
@@ -194,12 +194,12 @@
     {
       "currency": "CHF",
       "cash": {
-        "buy": 37.52,
-        "sell": 38.72
+        "buy": 37.48,
+        "sell": 38.68
       },
       "spot": {
-        "buy": 38.13,
-        "sell": 38.52
+        "buy": 38.09,
+        "sell": 38.48
       },
       "forward": {
         "buy": {
@@ -785,12 +785,12 @@
     "CHF": {
       "currency": "CHF",
       "cash": {
-        "buy": 37.52,
-        "sell": 38.72
+        "buy": 37.48,
+        "sell": 38.68
       },
       "spot": {
-        "buy": 38.13,
-        "sell": 38.52
+        "buy": 38.09,
+        "sell": 38.48
       },
       "forward": {
         "buy": {
