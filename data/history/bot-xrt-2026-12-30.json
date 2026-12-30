@@ -2,7 +2,7 @@
   "source": "Bank of Taiwan",
   "sourceUrl": "https://rate.bot.com.tw/xrt/flcsv/0/day",
   "base": "TWD",
-  "fetchedAtUtc": "2026-12-30T09:42:37.939642+00:00",
+  "fetchedAtUtc": "2026-12-30T10:30:26.788208+00:00",
   "rateCount": 19,
   "rates": [
     {
@@ -349,12 +349,12 @@
     {
       "currency": "THB",
       "cash": {
-        "buy": 0.8442,
-        "sell": 1.0342
+        "buy": 0.8449,
+        "sell": 1.0349
       },
       "spot": {
-        "buy": 0.9546,
-        "sell": 1.0006
+        "buy": 0.9553,
+        "sell": 1.0013
       },
       "forward": {
         "buy": {
@@ -535,8 +535,8 @@
     {
       "currency": "MYR",
       "cash": {
-        "buy": 6.901,
-        "sell": 8.426
+        "buy": 6.907,
+        "sell": 8.432
       },
       "spot": {
         "buy": null,
@@ -940,12 +940,12 @@
     "THB": {
       "currency": "THB",
       "cash": {
-        "buy": 0.8442,
-        "sell": 1.0342
+        "buy": 0.8449,
+        "sell": 1.0349
       },
       "spot": {
-        "buy": 0.9546,
-        "sell": 1.0006
+        "buy": 0.9553,
+        "sell": 1.0013
       },
       "forward": {
         "buy": {
@@ -1126,8 +1126,8 @@
     "MYR": {
       "currency": "MYR",
       "cash": {
-        "buy": 6.901,
-        "sell": 8.426
+        "buy": 6.907,
+        "sell": 8.432
       },
       "spot": {
         "buy": null,
